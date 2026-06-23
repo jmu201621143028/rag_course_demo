@@ -1,0 +1,53 @@
+[
+  {
+    "id": "q1",
+    "question": "RAG 为什么能够缓解大语言模型的幻觉问题？",
+    "reference_keywords": ["外部知识", "证据", "幻觉", "可追溯"]
+  },
+  {
+    "id": "q2",
+    "question": "RAG 系统中的文档切分为什么重要？",
+    "reference_keywords": ["切分", "上下文", "chunk", "文档"]
+  },
+  {
+    "id": "q3",
+    "question": "稀疏检索和稠密检索有什么区别？",
+    "reference_keywords": ["稀疏检索", "稠密检索", "关键词", "向量"]
+  },
+  {
+    "id": "q4",
+    "question": "为什么长上下文不能完全替代 RAG？",
+    "reference_keywords": ["长上下文", "检索", "证据", "上下文"]
+  },
+  {
+    "id": "q5",
+    "question": "RAG 在文档问答场景中有什么优势？",
+    "reference_keywords": ["文档问答", "来源", "证据", "知识库"]
+  },
+  {
+    "id": "q6",
+    "question": "RAG pipeline 通常包含哪些关键步骤？",
+    "reference_keywords": ["文本抽取", "向量化", "索引", "生成"]
+  },
+  {
+    "id": "q7",
+    "question": "为什么需要在答案中列出引用来源？",
+    "reference_keywords": ["引用", "来源", "可解释", "追溯"]
+  },
+  {
+    "id": "q8",
+    "question": "FAISS 在 RAG 系统中承担什么作用？",
+    "reference_keywords": ["FAISS", "向量索引", "相似度", "top-k"]
+  },
+  {
+    "id": "q9",
+    "question": "没有 API Key 时系统如何验证检索流程？",
+    "reference_keywords": ["fallback", "检索片段", "API Key", "流程"]
+  },
+  {
+    "id": "q10",
+    "question": "课程论文中可以如何评价一个小型 RAG 原型？",
+    "reference_keywords": ["retrieval_hit", "answer_keyword_hit", "来源数量", "答案长度"]
+  }
+]
+

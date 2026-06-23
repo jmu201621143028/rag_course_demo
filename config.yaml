@@ -1,0 +1,16 @@
+embedding_model: "BAAI/bge-small-zh-v1.5"
+normalize_embeddings: true
+embedding_batch_size: 32
+allow_hash_fallback: true
+hash_embedding_dim: 384
+
+chunk_size: 500
+chunk_overlap: 80
+top_k: 5
+
+llm:
+  provider: "openai_compatible"
+  model: "qwen-plus"
+  temperature: 0.2
+  max_tokens: 800
+
