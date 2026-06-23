@@ -6,9 +6,10 @@ from .llm_client import LLMClient
 from .retriever import Retriever
 
 
-SYSTEM_INSTRUCTION = """你是一个严谨的课程文档问答助手。
-请只根据给定的参考资料回答问题。
-如果参考资料中没有答案，请回答“根据当前文档无法确定”。
+SYSTEM_INSTRUCTION = """你是一个严谨的文档问答助手。
+请只根据给定的参考资料回答问题，不要引入资料外的设定。
+如果参考资料中直接包含答案，或可以由资料中的句子直接推出答案，请给出简洁明确的回答。
+只有在所有参考资料都没有相关信息时，才回答“根据当前文档无法确定”。
 回答后请列出使用到的资料编号。"""
 
 
@@ -42,4 +43,3 @@ class RAGPipeline:
             f"[资料{i}] 来源: {ctx['source']}\n内容: {ctx['text']}" for i, ctx in enumerate(contexts, start=1)
         )
         return f"{SYSTEM_INSTRUCTION}\n\n参考资料:\n{context_text}\n\n问题: {question}\n答案:"
-
